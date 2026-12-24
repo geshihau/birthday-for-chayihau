@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17152b">
+<title>致差异化 · 生辰快乐</title>
+<style>
+:root{--night:#17152b;--ink:#29233d;--gold:#e6c98a;--pale:#f6e8d1;--rose:#d99aab}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--pale);font-family:"Noto Serif SC","Songti SC",serif;overflow-x:hidden}
+.sky{position:relative;min-height:100svh;display:grid;place-items:center;isolation:isolate;overflow:hidden;
+background:radial-gradient(ellipse at 50% 38%,#51415e 0,#29243e 35%,#17152b 72%)}
+.sky:before{content:"";position:absolute;inset:0;opacity:.34;background-image:radial-gradient(1px 1px at 12% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 75% 14%,#fff 99%,transparent),radial-gradient(1px 1px at 86% 58%,#fff 99%,transparent),radial-gradient(1px 1px at 24% 72%,#fff 99%,transparent),radial-gradient(1px 1px at 48% 9%,#fff 99%,transparent);background-size:190px 160px}
+.moon{position:absolute;width:min(42vw,310px);aspect-ratio:1;border-radius:50%;top:11%;left:50%;transform:translateX(-50%);background:radial-gradient(circle at 35% 32%,#fff7df,#ead8b3 55%,#b89b7b 100%);box-shadow:0 0 55px #f4dca855,0 0 150px #e5c68a33}
+.moon:after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 72% 70%,#9c7e7b22 0 8%,transparent 9%),radial-gradient(circle at 32% 68%,#9c7e7b20 0 12%,transparent 13%)}
+.torii{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(80vw,570px);height:37vh;opacity:.36}
+.torii:before,.torii:after{content:"";position:absolute;background:#100f20}
+.torii:before{width:100%;height:13px;top:12%;left:0;border-radius:50% 50% 0 0}
+.torii:after{width:75%;height:9px;top:23%;left:12.5%}
+.post{position:absolute;bottom:0;width:22px;height:82%;background:#100f20}
+.post.left{left:17%}.post.right{right:17%}
+.hero{position:relative;z-index:2;text-align:center;padding:240px 22px 110px;max-width:760px}
+.eyebrow{letter-spacing:.42em;color:var(--gold);font-size:12px}
+h1{font-weight:400;font-size:clamp(42px,9vw,82px);letter-spacing:.12em;margin:24px 0 12px;text-shadow:0 4px 25px #0b0a19}
+.subtitle{font-size:clamp(14px,3vw,18px);letter-spacing:.24em;color:#ead9c5}
+.seal{display:inline-grid;place-items:center;border:1px solid #d9bd83;color:#e7c98c;width:56px;height:56px;margin:32px auto 22px;transform:rotate(45deg);font-size:17px}
+.seal span{transform:rotate(-45deg)}
+.scroll{margin-top:34px;color:#c8b49b;font-size:12px;letter-spacing:.3em}
+main{background:linear-gradient(#17152b,#211d34 45%,#17152b);padding:75px 20px 90px}
+.card{max-width:720px;margin:auto;border:1px solid #b99b6d66;padding:clamp(28px,6vw,58px);text-align:center;position:relative;background:linear-gradient(145deg,#ffffff08,#ffffff02);box-shadow:0 20px 80px #08071355}
+.card:before,.card:after{content:"✧";position:absolute;color:var(--gold);font-size:24px}
+.card:before{top:14px;left:18px}.card:after{bottom:14px;right:18px}
+.kicker{color:var(--gold);letter-spacing:.35em;font-size:12px}
+h2{font-weight:400;font-size:clamp(25px,5vw,38px);letter-spacing:.12em;margin:20px 0 28px}
+.message{font-size:16px;line-height:2.25;color:#eadfcf;letter-spacing:.06em}
+.message p{margin:12px 0}
+.signature{color:var(--gold);margin-top:32px;letter-spacing:.18em}
+button{margin-top:35px;border:1px solid var(--gold);background:transparent;color:var(--pale);padding:14px 28px;font:inherit;letter-spacing:.16em;cursor:pointer;transition:.25s}
+button:hover{background:#e6c98a18;box-shadow:0 0 24px #e6c98a33}
+.hidden-note{max-height:0;overflow:hidden;transition:max-height .8s ease,opacity .8s ease;opacity:0;color:#f1d9b2;line-height:2;margin-top:0}
+.hidden-note.open{max-height:220px;opacity:1;margin-top:24px}
+footer{text-align:center;padding:0 20px 55px;color:#9c8ba5;font-size:12px;letter-spacing:.2em;background:#17152b}
+.petal{position:fixed;top:-30px;z-index:5;pointer-events:none;color:#e7b8c3;animation:fall linear forwards;opacity:.8}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(540deg);opacity:0}}
+@media(max-width:520px){.hero{padding-top:220px}.moon{top:10%;width:58vw}.torii{height:28vh}.message{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section class="sky">
+  <div class="moon"></div>
+  <div class="torii"><i class="post left"></i><i class="post right"></i></div>
+  <div class="hero">
+    <div class="eyebrow">十二月廿五 · 生辰之日</div>
+    <h1>差异化</h1>
+    <div class="subtitle">愿此间明月，岁岁照君安</div>
+    <div class="seal"><span>祝</span></div>
+    <div class="scroll">向下 · 收下一份祝愿</div>
+  </div>
+</section>
+<main>
+  <section class="card">
+    <div class="kicker">一封来自人间的祝词</div>
+    <h2>生辰快乐，差异化。</h2>
+    <div class="message">
+      <p>愿你新的一岁，心有山海，眼底有光。</p>
+      <p>走过四季，也总能遇见值得期待的风景；</p>
+      <p>偶有风雨，仍有人间温柔为你留灯。</p>
+      <p>愿你自在如风，明亮如月，</p>
+      <p>不必成为谁的期待，只管成为自己喜欢的模样。</p>
+      <p>愿往后的日子，喜乐常伴，好运常在。</p>
+    </div>
+    <div class="signature">—— 今夜的月色，也为你而明</div>
+    <button id="wishButton" type="button">开启一份隐藏祝福 ✧</button>
+    <div class="hidden-note" id="hiddenNote">
+      <p>愿你所求皆有回响，所行皆有繁花。</p>
+      <p>生日快乐。愿新的一岁，平安顺遂，万事胜意。 ♡</p>
+    </div>
+  </section>
+</main>
+<footer>✦ 乙巳岁末 · 为差异化而作 ✦</footer>
+<script>
+const button=document.getElementById('wishButton');
+const note=document.getElementById('hiddenNote');
+button.addEventListener('click',()=>{
+  const open=note.classList.toggle('open');
+  button.textContent=open?'收起这份祝福':'开启一份隐藏祝福 ✧';
+  if(open){for(let i=0;i<18;i++){setTimeout(makePetal,i*65)}}
+});
+function makePetal(){
+ const p=document.createElement('span');p.className='petal';p.textContent=['✿','❀','✧'][Math.floor(Math.random()*3)];
+ p.style.left=Math.random()*100+'vw';p.style.setProperty('--drift',(Math.random()*180-90)+'px');
+ p.style.fontSize=(12+Math.random()*14)+'px';p.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(p);setTimeout(()=>p.remove(),11000);
+}
+</script>
+</body>
+</html>
